@@ -1,0 +1,20 @@
+{
+  "initial_validation": {
+    "mean_reward": -200.0,
+    "success_rate": 0.0,
+    "episodes": 20
+  },
+  "last_validation": {
+    "episode": 600,
+    "mean_reward": -150.25,
+    "success_rate": 0.7,
+    "episodes": 20
+  },
+  "best_validation": {
+    "episode": 550,
+    "mean_reward": -140.1,
+    "success_rate": 1.0,
+    "episodes": 20
+  },
+  "total_environment_steps": 105215
+}
