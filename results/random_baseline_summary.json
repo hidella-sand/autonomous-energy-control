@@ -1,0 +1,18 @@
+{
+  "environment": "MountainCar-v0",
+  "gymnasium_version": "1.4.0",
+  "policy": "uniform_random",
+  "episodes": 100,
+  "seed_start": 20000,
+  "seed_end": 20099,
+  "action_seed_offset": 1000000,
+  "max_steps": 200,
+  "successful_episodes": 0,
+  "failed_episodes": 100,
+  "success_rate": 0.0,
+  "mean_reward": -200.0,
+  "std_reward": 0.0,
+  "mean_steps": 200.0,
+  "mean_successful_steps": null,
+  "reward_shaping": false
+}
