@@ -1,0 +1,4 @@
+action,meaning,start_position,next_position,start_velocity,next_velocity,reward,terminated,truncated
+0,Push left,-0.4452087879180908,-0.44679132103919983,0.0,-0.0015825206646695733,-1.0,False,False
+1,No push,-0.4452087879180908,-0.4457913041114807,0.0,-0.0005825206753797829,-1.0,False,False
+2,Push right,-0.4452087879180908,-0.444791316986084,0.0,0.00041747934301383793,-1.0,False,False
