@@ -1,0 +1,53 @@
+{
+  "environment": "MountainCar-v0",
+  "gymnasium_version": "1.4.0",
+  "torch_version": "2.15.0+cpu",
+  "test_seed_start": 20000,
+  "test_seed_end": 20099,
+  "random_action_seed_offset": 1000000,
+  "checkpoint_validation": {
+    "episode": 550,
+    "mean_reward": -140.1,
+    "success_rate": 1.0,
+    "episodes": 20
+  },
+  "reward_shaping_in_evaluation": false,
+  "random": {
+    "policy": "Random",
+    "episodes": 100,
+    "successes": 0,
+    "success_rate_pct": 0.0,
+    "ci_low_pct": 0,
+    "ci_high_pct": 3.699480747600191,
+    "mean_reward": -200.0,
+    "std_reward": 0.0,
+    "mean_steps": 200.0,
+    "mean_success_steps": null,
+    "fastest_success_steps": null
+  },
+  "dqn": {
+    "policy": "DQN",
+    "episodes": 100,
+    "successes": 100,
+    "success_rate_pct": 100.0,
+    "ci_low_pct": 96.30051925239981,
+    "ci_high_pct": 99.99999999999999,
+    "mean_reward": -131.04,
+    "std_reward": 31.765529885221323,
+    "mean_steps": 131.04,
+    "mean_success_steps": 131.04,
+    "fastest_success_steps": 85
+  },
+  "reward_gain": 68.96000000000001,
+  "step_reduction_pct": 34.480000000000004,
+  "success_gain_percentage_points": 100.0,
+  "baseline_check": "Manikanta CSV agrees on seed, reward, steps and success.",
+  "mean_action_selection_ms": 0.4395041437955236,
+  "p95_action_selection_ms": 1.0208699981376381,
+  "monitoring_example": {
+    "window": 20,
+    "min_success_pct": 90,
+    "max_mean_steps": 170,
+    "alert_windows": 0
+  }
+}
